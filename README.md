@@ -1,6 +1,7 @@
 # BlackJack Vite
 
 Pasos para ejecutar proyecto:
+(Nueva frase agregada)
 
 1. Clonar repositorio
 2. Ejecutar ```npm install``` para reconstruir los módulos de node
